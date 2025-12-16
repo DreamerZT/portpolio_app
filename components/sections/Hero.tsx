@@ -35,7 +35,7 @@ export function Hero() {
             >
               안녕하세요,
               <br />
-              <span className="text-blue-600 dark:text-blue-400">
+              <span className="text-green-600 dark:text-green-400">
                 {profile.name}
               </span>
               입니다
